@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\anica\\OneDrive\\Desktop\\Strukture\\Zadatak 6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFEE2F4-92F6-4FBB-9A7C-841FA66D869E}|Zadatak 6\\Zadatak 6.vcxproj|C:\\Users\\anica\\OneDrive\\Desktop\\Strukture\\Zadatak 6\\Zadatak 6\\ZAD6.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{CFFEE2F4-92F6-4FBB-9A7C-841FA66D869E}|Zadatak 6\\Zadatak 6.vcxproj|solutionrelative:Zadatak 6\\ZAD6.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFEE2F4-92F6-4FBB-9A7C-841FA66D869E}|Zadatak 6\\Zadatak 6.vcxproj|C:\\Users\\anica\\OneDrive\\Desktop\\Strukture\\Zadatak 6\\Zadatak 6\\racun3.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{CFFEE2F4-92F6-4FBB-9A7C-841FA66D869E}|Zadatak 6\\Zadatak 6.vcxproj|solutionrelative:Zadatak 6\\racun3.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFEE2F4-92F6-4FBB-9A7C-841FA66D869E}|Zadatak 6\\Zadatak 6.vcxproj|C:\\Users\\anica\\OneDrive\\Desktop\\Strukture\\Zadatak 6\\Zadatak 6\\racun2.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{CFFEE2F4-92F6-4FBB-9A7C-841FA66D869E}|Zadatak 6\\Zadatak 6.vcxproj|solutionrelative:Zadatak 6\\racun2.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFEE2F4-92F6-4FBB-9A7C-841FA66D869E}|Zadatak 6\\Zadatak 6.vcxproj|C:\\Users\\anica\\OneDrive\\Desktop\\Strukture\\Zadatak 6\\Zadatak 6\\racun1.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{CFFEE2F4-92F6-4FBB-9A7C-841FA66D869E}|Zadatak 6\\Zadatak 6.vcxproj|solutionrelative:Zadatak 6\\racun1.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFEE2F4-92F6-4FBB-9A7C-841FA66D869E}|Zadatak 6\\Zadatak 6.vcxproj|C:\\Users\\anica\\OneDrive\\Desktop\\Strukture\\Zadatak 6\\Zadatak 6\\racuni.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{CFFEE2F4-92F6-4FBB-9A7C-841FA66D869E}|Zadatak 6\\Zadatak 6.vcxproj|solutionrelative:Zadatak 6\\racuni.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "racun3.txt",
+              "DocumentMoniker": "C:\\Users\\anica\\OneDrive\\Desktop\\Strukture\\Zadatak 6\\Zadatak 6\\racun3.txt",
+              "RelativeDocumentMoniker": "Zadatak 6\\racun3.txt",
+              "ToolTip": "C:\\Users\\anica\\OneDrive\\Desktop\\Strukture\\Zadatak 6\\Zadatak 6\\racun3.txt",
+              "RelativeToolTip": "Zadatak 6\\racun3.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-11-30T21:21:14.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "racun2.txt",
+              "DocumentMoniker": "C:\\Users\\anica\\OneDrive\\Desktop\\Strukture\\Zadatak 6\\Zadatak 6\\racun2.txt",
+              "RelativeDocumentMoniker": "Zadatak 6\\racun2.txt",
+              "ToolTip": "C:\\Users\\anica\\OneDrive\\Desktop\\Strukture\\Zadatak 6\\Zadatak 6\\racun2.txt",
+              "RelativeToolTip": "Zadatak 6\\racun2.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-11-30T21:20:47.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "racun1.txt",
+              "DocumentMoniker": "C:\\Users\\anica\\OneDrive\\Desktop\\Strukture\\Zadatak 6\\Zadatak 6\\racun1.txt",
+              "RelativeDocumentMoniker": "Zadatak 6\\racun1.txt",
+              "ToolTip": "C:\\Users\\anica\\OneDrive\\Desktop\\Strukture\\Zadatak 6\\Zadatak 6\\racun1.txt",
+              "RelativeToolTip": "Zadatak 6\\racun1.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-11-30T21:20:22.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "racuni.txt",
+              "DocumentMoniker": "C:\\Users\\anica\\OneDrive\\Desktop\\Strukture\\Zadatak 6\\Zadatak 6\\racuni.txt",
+              "RelativeDocumentMoniker": "Zadatak 6\\racuni.txt",
+              "ToolTip": "C:\\Users\\anica\\OneDrive\\Desktop\\Strukture\\Zadatak 6\\Zadatak 6\\racuni.txt",
+              "RelativeToolTip": "Zadatak 6\\racuni.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-11-30T21:19:51.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ZAD6.cpp",
+              "DocumentMoniker": "C:\\Users\\anica\\OneDrive\\Desktop\\Strukture\\Zadatak 6\\Zadatak 6\\ZAD6.cpp",
+              "RelativeDocumentMoniker": "Zadatak 6\\ZAD6.cpp",
+              "ToolTip": "C:\\Users\\anica\\OneDrive\\Desktop\\Strukture\\Zadatak 6\\Zadatak 6\\ZAD6.cpp",
+              "RelativeToolTip": "Zadatak 6\\ZAD6.cpp",
+              "ViewState": "AgIAAJUAAACAlJmZmZkuwKEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-30T21:18:52.34Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
