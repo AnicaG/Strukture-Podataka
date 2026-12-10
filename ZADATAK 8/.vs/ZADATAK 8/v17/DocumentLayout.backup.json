@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\anica\\OneDrive\\Desktop\\Strukture\\ZADATAK 8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{74E05A90-949C-4CD0-9B30-FE95979258D5}|ZADATAK 8\\ZADATAK 8.vcxproj|C:\\Users\\anica\\OneDrive\\Desktop\\Strukture\\ZADATAK 8\\ZADATAK 8\\ZAD8.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{74E05A90-949C-4CD0-9B30-FE95979258D5}|ZADATAK 8\\ZADATAK 8.vcxproj|solutionrelative:ZADATAK 8\\ZAD8.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74E05A90-949C-4CD0-9B30-FE95979258D5}|ZADATAK 8\\ZADATAK 8.vcxproj|C:\\Users\\anica\\OneDrive\\Desktop\\Strukture\\ZADATAK 8\\ZADATAK 8\\levelsort.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{74E05A90-949C-4CD0-9B30-FE95979258D5}|ZADATAK 8\\ZADATAK 8.vcxproj|solutionrelative:ZADATAK 8\\levelsort.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "levelsort.h",
+              "DocumentMoniker": "C:\\Users\\anica\\OneDrive\\Desktop\\Strukture\\ZADATAK 8\\ZADATAK 8\\levelsort.h",
+              "RelativeDocumentMoniker": "ZADATAK 8\\levelsort.h",
+              "ToolTip": "C:\\Users\\anica\\OneDrive\\Desktop\\Strukture\\ZADATAK 8\\ZADATAK 8\\levelsort.h",
+              "RelativeToolTip": "ZADATAK 8\\levelsort.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-10T12:15:03.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ZAD8.c",
+              "DocumentMoniker": "C:\\Users\\anica\\OneDrive\\Desktop\\Strukture\\ZADATAK 8\\ZADATAK 8\\ZAD8.c",
+              "RelativeDocumentMoniker": "ZADATAK 8\\ZAD8.c",
+              "ToolTip": "C:\\Users\\anica\\OneDrive\\Desktop\\Strukture\\ZADATAK 8\\ZADATAK 8\\ZAD8.c",
+              "RelativeToolTip": "ZADATAK 8\\ZAD8.c",
+              "ViewState": "AgIAAGYAAACALTMzMzMbwIYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-12-10T11:14:43.164Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
