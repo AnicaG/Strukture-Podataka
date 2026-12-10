@@ -1,24 +1,78 @@
+
 #pragma once
 
-void levelorder(position root) {
-    position red[100];
-    int head = 0;
-    int tail = 0;
+typedef struct red* positionr;
+
+typedef struct red {
+    position stablo;
+    positionr next;
+} red;
+
+// dodavanje novog elementa na kraj reda
+void dodajured(position root, positionr* front, positionr* rear)
+{
+    positionr novi = malloc(sizeof(red));
+
+    if (novi == NULL)
+        return;
+
+    novi->stablo = root;
+    novi->next = NULL;
+
+    // ako je red prazan, novi element je i pocetak i kraj
+    if (*rear == NULL)
+        *front = novi;
+    else
+        (*rear)->next = novi;
+
+    *rear = novi;
+}
+
+// uzimanje prvog elementa iz reda
+position uzmiizreda(positionr* front, positionr* rear)
+{
+    positionr temp = *front;
+    position root = temp->stablo;
+
+    // pomicanje pocetka reda na sljedeci element
+    *front = temp->next;
+
+    // ako je red prazan, i kraj postaje NULL
+    if (*front == NULL)
+        *rear = NULL;
+
+    free(temp);
+
+    return root;
+}
+
+// ispis stabla po razinama
+void levelorder(position root)
+{
+    positionr front = NULL;
+    positionr rear = NULL;
+    position temp;
 
     if (root == NULL)
         return;
 
-    red[tail++] = root;
+    // dodajemo korijen stabla u red
+    dodajured(root, &front, &rear);
 
-    while (head < tail) {
-        position current = red[head++];
+    // ponavljamo dok red nije prazan
+    while (front != NULL)
+    {
+        // uzimamo prvi element iz reda
+        temp = uzmiizreda(&front, &rear);
 
-        printf("%d ", current->br);
+        printf("%d ", temp->br);
 
-        if (current->left != NULL)
-            red[tail++] = current->left;
+        // dodajemo lijevo dijete ako postoji
+        if (temp->left != NULL)
+            dodajured(temp->left, &front, &rear);
 
-        if (current->right != NULL)
-            red[tail++] = current->right;
+        // dodajemo desno dijete ako postoji
+        if (temp->right != NULL)
+            dodajured(temp->right, &front, &rear);
     }
 }
